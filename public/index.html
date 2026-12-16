@@ -1,0 +1,116 @@
+<!-- every html document should start with this -->
+<!DOCTYPE html>
+
+<!-- every html document should start with this -->
+<html lang="en"> <!-- the lang attribute sets up the language for the page which is english -->
+
+<!-- the head section contains metadata about the webpage, including character encoding, viewport settings for responsive design, the title of the page,
+and a link to an external CSS stylesheet for styling the webpage -->
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- the title element sets the title of the webpage that appears in the browser tab -->
+<title>My Personal Dashboard</title> 
+
+<!-- the link element connects the webpage to an external CSS stylesheet for styling and script for external javascript-->
+<script src="dashboard_project.js.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<!-- the body section contains the visible content of the webpage, including a header, a dashboard section to display user information,
+ and a form for updating that information -->
+<body>
+
+<!-- the header element contains a heading for the webpage -->
+    <header>
+
+<!-- the h1 element displays the main heading of the webpage, which is "Personal Dashboard" -->
+        <h1>Personal Dashboard</h1>
+
+    </header>
+
+
+<!-- Fetched Data Section -->
+<div id="fetchedDataSection">
+
+<!-- the h2 element displays a subheading for the section that shows users fetched from an API -->
+    <h2>Fetched Users from API</h2>
+
+<!-- Button to retrieve all users from the API -->
+    <button id="viewAllUsers">View All Users</button>
+
+<!-- Shows API status messages -->
+    <p id="apiMessage"></p>
+
+<!-- Shows the fetched user data -->
+    <div id="user-display"></div>
+
+</div>
+
+</div>
+    
+<!-- the div element contains the dashboard content
+and sections it off from the rest of the page -->
+    <div id="dashboard">
+
+    <h2>Your Information</h2>
+
+<!-- This section displays the user's information and the span element displays the user inputs by assigning them to the respective IDs from the javascript -->
+    <p>Name: <span id="displayName"></span></p>
+
+    <p>Email: <span id="displayEmail"></span></p>
+
+    <p>Favorite Color: <span id="displayColor"></span></p>
+
+</div>
+
+
+
+
+<!-- the form element contains the input fields for updating user information -->
+<form id="userForm">
+
+<!-- this is the heading for the form to update user information -->
+<h2>Update Your Information Below</h2>
+
+<!-- the label element provides a description for each input field -->
+        <label>Name:</label><br>
+
+<!-- the input element creates a text field for the user to enter their name -->
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label><br>
+
+<!-- the input element creates an email field for the user to enter their email address
+only allowing for email format which contains the @ symbol entires without the @ symbol will be rejected -->
+        <input type="email" id="email"><br><br>
+
+        <label>Favorite Color:</label><br>
+        <input type="text" id="favcolor"><br><br>
+
+<!-- the button element creates a submit button for the form -->
+        <button type="submit">Submit</button>
+
+    </form>
+
+<div id="activitySection">
+<!-- Activity List -->
+<h2>Activity List</h2>
+
+<!-- the button element creates a button for sorting the activity list by last activity -->
+<button id="sortActivitiesButton">Sort by Last Activity</button>
+
+<!-- the unordered list element will display the user's activities in a list format -->
+<ul id="activityList"></ul>
+
+</div>
+
+</body>
+
+</html>
+    
